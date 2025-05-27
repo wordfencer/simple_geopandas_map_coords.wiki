@@ -1,1 +1,1 @@
-![Example Output Map (using sample coordinates from script)](https://worldmapcoords.s3.us-east-1.amazonaws.com/static/img/worldmap.png)
+Example Output Map (using sample coordinates from script: [https://worldmapcoords.s3.us-east-1.amazonaws.com/static/img/worldmap.png](https://worldmapcoords.s3.us-east-1.amazonaws.com/static/img/worldmap.png)
